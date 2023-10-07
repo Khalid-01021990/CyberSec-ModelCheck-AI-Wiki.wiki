@@ -1,5 +1,3 @@
-# 4-Year PhD Plan: Enhanced Cybersecurity with Model Checking and Intelligent Algorithms
-
 ## Overview
 
 This wiki page provides a comprehensive 4-year plan detailing the main activities and modules for the PhD topic "Enhanced cybersecurity with model checking and intelligent algorithms."
