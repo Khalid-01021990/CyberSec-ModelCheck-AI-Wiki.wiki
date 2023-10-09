@@ -6,11 +6,12 @@ This wiki page provides a comprehensive 4-year plan detailing the main activitie
 
 ### Year 1: Foundations
 
-#### Months 1-2: Cybersecurity
-- [ ] Basics of Cybersecurity
-- [ ] Network Security
-- [ ] Cryptography
-- [ ] Malware and Attack Types
+#### Months 1-2: Formal Methods
+- [ ] Introduction to Formal Methods
+- [ ] Propositional Logic
+- [ ] Predicate Logic
+- [ ] Basics of Model Checking
+
 
 #### Months 3-4: Machine Learning
 - [ ] Introduction to ML
@@ -18,11 +19,12 @@ This wiki page provides a comprehensive 4-year plan detailing the main activitie
 - [ ] Unsupervised Learning
 - [ ] Basic Algorithms: Regression, Decision Trees
 
-#### Months 5-6: Formal Methods
-- [ ] Introduction to Formal Methods
-- [ ] Propositional Logic
-- [ ] Predicate Logic
-- [ ] Basics of Model Checking
+
+#### Months 5-6: Cybersecurity
+- [ ] Basics of Cybersecurity
+- [ ] Network Security
+- [ ] Cryptography
+- [ ] Malware and Attack Types
 
 #### Months 7-12: Practical & Literature
 - [ ] Cybersecurity labs
